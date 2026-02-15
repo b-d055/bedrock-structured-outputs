@@ -1,6 +1,6 @@
 # Your JSON Schema Is a Prompt: AWS Bedrock Structured Output Examples
 
-Companion notebook for the blog post: **Your JSON Schema Is a Prompt: A Deep Dive for AWS Bedrock**
+Companion notebook for the blog post: [**Your JSON Schema Is a Prompt**](https://dev.to/aws-builders/your-json-schema-is-a-prompt-tips-for-aws-bedrock-structured-output-5aie) by Bryan Doss.
 
 Runnable examples demonstrating how schema design choices — field names, descriptions, ordering, and enums — directly affect the quality of structured LLM outputs on AWS Bedrock.
 
